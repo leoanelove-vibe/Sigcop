@@ -1,0 +1,6 @@
+{
+  "summary": "Plano de implementação para expandir o layout do SIGCOP para 100% da largura da tela (w-full) em todas as páginas, cabeçalho e rodapé, e otimizar as larguras e quebras de texto das colunas da tabela de Gestão de Contratos para eliminar a barra de rolagem horizontal.",
+  "updatedAt": "2026-11-06T12:34:06.669101392Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

@@ -1,0 +1,8 @@
+{
+  "name": "SIGCOP - Gestão de Processos e Contratos",
+  "description": "Sistema integrado de gestão pública para controle de processos de compras, licitações, contratos e prazos de vigência.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
